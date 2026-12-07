@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/recruitment-platform-guidelines" },
 };
 
-const sections = [
+const sections: [string, string[]][] = [
   [
     "For Job Seekers",
     [
@@ -81,8 +81,8 @@ export default function RecruitmentPlatformGuidelinesPage() {
           <p>
             Report fake vacancies, fraudulent profiles, forged qualifications, harassment,
             suspicious payment requests, data misuse, impersonation or security concerns to{" "}
-            <a href="mailto:support@careermed.in?subject=CareerMed%20Report%20Abuse">
-              support@careermed.in
+            <a href="mailto:grievance@careermed.in">
+              grievance@careermed.in
             </a>
             . Include the relevant profile, vacancy or account details, but never send passwords,
             OTPs or unnecessary sensitive documents.

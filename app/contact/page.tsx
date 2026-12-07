@@ -81,7 +81,7 @@ export default function ContactPage() {
           </div>
           <div className="mt-6 grid gap-6 md:grid-cols-3">
             <a
-              href="mailto:support@careermed.in?subject=CareerMed%20Grievance"
+              href="mailto:grievance@careermed.in"
               className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-50 text-rose-700">
@@ -91,10 +91,10 @@ export default function ContactPage() {
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 Report a concern or request help resolving an issue.
               </p>
-              <p className="mt-4 text-sm font-semibold text-rose-700">Email the grievance team</p>
+              <p className="mt-4 text-sm font-semibold text-rose-700">grievance@careermed.in</p>
             </a>
             <a
-              href="mailto:support@careermed.in?subject=CareerMed%20Privacy%20Request"
+              href="mailto:privacy@careermed.in"
               className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-violet-200 hover:shadow-lg"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-50 text-violet-700">
@@ -104,10 +104,10 @@ export default function ContactPage() {
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 Submit a privacy question, request, or concern.
               </p>
-              <p className="mt-4 text-sm font-semibold text-violet-700">Email the privacy team</p>
+              <p className="mt-4 text-sm font-semibold text-violet-700">privacy@careermed.in</p>
             </a>
             <a
-              href="mailto:support@careermed.in?subject=CareerMed%20Business%20Enquiry"
+              href="mailto:business@careermed.in"
               className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-amber-200 hover:shadow-lg"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-700">
@@ -117,7 +117,7 @@ export default function ContactPage() {
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 Connect with us about organisational or business matters.
               </p>
-              <p className="mt-4 text-sm font-semibold text-amber-700">Email CareerMed</p>
+              <p className="mt-4 text-sm font-semibold text-amber-700">business@careermed.in</p>
             </a>
           </div>
           <p className="mt-10 text-center text-sm text-slate-500">

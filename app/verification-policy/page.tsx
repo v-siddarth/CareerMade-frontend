@@ -76,8 +76,8 @@ export default function VerificationPolicyPage() {
           <h3>Contact</h3>
           <p>
             For verification-related queries, correction requests or disputes, email{" "}
-            <a href="mailto:support@careermed.in?subject=CareerMed%20Verification%20Request">
-              support@careermed.in
+            <a href="mailto:grievance@careermed.in">
+              grievance@careermed.in
             </a>{" "}
             with your registered account details and the relevant verification category or reference
             number. Do not send passwords, OTPs, UPI PINs or other confidential authentication

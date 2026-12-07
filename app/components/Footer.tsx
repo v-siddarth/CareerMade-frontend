@@ -212,7 +212,7 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:support@careermed.in?subject=CareerMed%20Grievance"
+                  href="mailto:grievance@careermed.in"
                   className="hover:text-white"
                 >
                   Grievance
@@ -220,7 +220,7 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:support@careermed.in?subject=CareerMed%20Privacy%20Request"
+                  href="mailto:privacy@careermed.in"
                   className="hover:text-white"
                 >
                   Privacy
@@ -228,7 +228,7 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:support@careermed.in?subject=CareerMed%20Business%20Enquiry"
+                  href="mailto:business@careermed.in"
                   className="hover:text-white"
                 >
                   Business Enquiries
