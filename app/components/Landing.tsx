@@ -266,7 +266,7 @@ export default function CareerMedLanding() {
                                 <TrendingUp className="w-6 h-6" />
                             </div>
                             <h3 className="text-lg font-bold text-gray-900 mb-1 text-center">High Success</h3>
-                            <p className="text-gray-500 text-xs text-center uppercase tracking-wider font-semibold">Proven Placement</p>
+                            <p className="text-gray-500 text-xs text-center uppercase tracking-wider font-semibold">Career Growth</p>
                         </div>
                     </div>
                 </div>
