@@ -9,45 +9,50 @@ export const metadata: Metadata = {
   alternates: { canonical: "/recruitment-platform-guidelines" },
 };
 
-const sections: [string, string[]][] = [
-  [
-    "For Job Seekers",
-    [
+interface GuidelineSection {
+  heading: string;
+  points: string[];
+}
+
+const sections: GuidelineSection[] = [
+  {
+    heading: "For Job Seekers",
+    points: [
       "Keep identity, qualifications, registration, experience and profile information accurate, complete and current.",
       "Do not use another person's identity or documents, submit forged or misleading records, conceal material restrictions where disclosure is required, or create duplicate or deceptive accounts.",
       "Apply responsibly, communicate respectfully and protect your account credentials and personal documents.",
       "CareerMed does not authorise anyone to demand money in exchange for an interview, selection, appointment letter or guaranteed job. Independently verify employers, offers, work location, compensation and terms before accepting an opportunity.",
     ],
-  ],
-  [
-    "For Employers and Recruiters",
-    [
+  },
+  {
+    heading: "For Employers and Recruiters",
+    points: [
       "Register and post vacancies only when authorised to represent the relevant organisation. Keep vacancy details genuine, current and sufficiently clear for candidates to assess the opportunity.",
       "Use candidate information solely for legitimate recruitment purposes. Restrict access to authorised personnel, protect it appropriately, do not sell or misuse it, and delete or anonymise it when no longer required, subject to lawful retention.",
       "Treat candidates fairly and professionally. Do not use harassment, coercion, fraudulent promises, unlawful discrimination or undisclosed demands for money.",
       "Employers are solely responsible for selection, offers, remuneration, workplace conditions, professional credentialing, clinical duties, patient safety and all other employment or engagement decisions.",
     ],
-  ],
-  [
-    "Healthcare-Specific Requirements",
-    [
+  },
+  {
+    heading: "Healthcare-Specific Requirements",
+    points: [
       "Healthcare employers must independently verify identity, qualifications, registrations, licences, experience and eligibility for regulated roles. CareerMed verification does not replace credentialing, privileging, reference checks or statutory obligations.",
       "CareerMed does not assign clinical duties, grant hospital privileges, supervise clinical practice or control patient care. The employing organisation remains responsible for clinical governance, scope of practice, supervision, safety and legal compliance.",
     ],
-  ],
-  [
-    "Platform Integrity",
-    [
+  },
+  {
+    heading: "Platform Integrity",
+    points: [
       "Users must not create fake or impersonation accounts, upload unlawful or misleading content, harass other users, introduce malicious code, scrape data, bypass access controls, use unauthorised automation or misuse the Platform for unlawful activity.",
       "CareerMed may investigate suspected violations and take proportionate action, including requesting clarification, restricting content or features, suspending verification, terminating access, preserving records or cooperating with lawful authorities.",
     ],
-  ],
-  [
-    "Independent Verification and Liability",
-    [
+  },
+  {
+    heading: "Independent Verification and Liability",
+    points: [
       "CareerMed facilitates connections and recruitment-related interactions. It does not guarantee employment, candidate suitability, employer suitability, salary, job availability, successful hiring or any particular outcome. Candidates and employers must independently verify all material information before entering an employment or professional engagement.",
     ],
-  ],
+  },
 ];
 
 export default function RecruitmentPlatformGuidelinesPage() {
@@ -67,7 +72,7 @@ export default function RecruitmentPlatformGuidelinesPage() {
             clinical-supervision or placement relationship between CareerMed and a candidate or
             employer.
           </p>
-          {sections.map(([heading, points]) => (
+          {sections.map(({ heading, points }) => (
             <section key={heading}>
               <h3>{heading}</h3>
               <ul>
